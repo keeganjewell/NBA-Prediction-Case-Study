@@ -18,10 +18,18 @@ The datasets contain team-level game statistics from the 2025–26 NBA regular s
 
 ## Data Source
 
-The datasets were obtained from the original DS 4002 Project 2, NBA Game Outcome Prediction.
+The original NBA game logs were obtained from BoxScore Lab, a third-party provider of NBA game statistics derived from official NBA game records.
+
+The datasets were reused from DS 4002 Project 2, NBA Game Outcome Prediction.
 
 Original project repository:
 https://github.com/nathannguyen13/NBA-Game-Outcome-Prediction
+
+According to the original project documentation, the datasets are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+The repository's MIT License applies to the software, not the underlying NBA datasets. The data is provided for educational and academic analysis.
 
 ## Data Dictionary
 
